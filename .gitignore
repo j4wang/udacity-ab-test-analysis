@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+
+# Environment files
+.env
+
+# Large data files
+data/*.zip
+
+# Generated Output
+outputs/figures/
+outputs/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoint data
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
